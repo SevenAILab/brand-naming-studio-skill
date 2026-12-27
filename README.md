@@ -105,3 +105,5 @@ python3 scripts/check_naming_output.py output.md
 ## 作者
 
 Seven AI Lab
+
+如需在线一键体检，可使用配套网站 [BrandGEO (brandgeo.app)](https://brandgeo.app/en/tools/geo-audit) 免费检测 AI 搜索可见度与 GEO 结构。
